@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!--The characterSet "UTF-8" is to enable english language, letters and emojis. It's the most common characterset-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--The viewpoint meta tag is used to support mobile-first UX design. Device-width for layout matching device width + scale 1 means the website it set at 100% zoom-->
+    <title> Jay's Film Shelf</title>
+
+<link rel="stylesheet" href="css/pico.min.css">
+<!--Pico.css minimal style-->
+
+<link rel="stylesheet" href="css/style.css">
+<!--Custom theme-cinema theme-->
+
+</head>
+
+<body>
+<a class="skip-link" href="#main-content">skip to main content</a>
+<!--Skip link for readers to jump straight to the main contents-->
+
+<header>
+    <nav>
+        <strong>Jay's Film Shelf</strong>
+
+        <ul>
+            <li><a href="index.html" aria-current="page">Now Showing</a></li>
+            <!--aria-current="page" has been added to help screen readers announce which page the user is currently on. This assists visually impaired users to navigate the site easier-->
+            <li><a href="old-classics.html">Old Classics</a></li>
+            <li><a href="modern-gems.html">Modern Gems</a></li>
+            <li><a href="recommend.html"> Recommend a Film</a></li>
+            <li><a href="references.html">Credits</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="main-content">
+    <h1>Welcome to Jay's Film Shelf</h1>
+    <!--Main content of this page-->
+
+    <section aria-labelledby="about-site-heading">
+        <!--This commences the about section. The aria-labelledby attribute has been again used for user navigation, typically applicable for the visually impaired-->
+        <h2 id="about-site-heading">Grab your popcorn and take your seats</h2>
+        <p>
+            Welcome to Jay's Film Shelf: the small corner of the internet where the lights darken, the screen widens and stories take centre stage.
+            I've watched many films, definitely too many. These are the films that genuinely stayed with me far after the credits rolled.
+            I'll take you through timeless classics to modern gems, each one has earned its place for a unique reason
+        </p>
+        <p>
+            I want you to think of this site as a friendly recommendation. I am here to enjoy these films not critique them and if any catch your eye,
+            I emplore you to give it a watch. Stricly No spoiler zone - just highlights and personal favourites moments for films that deserve a watch.
+         </p>
+
+    </section>
+
+    <section aria-labelledby="beauty-of-cinema-heading">
+        <!--beauty of cinema section with embedded Youtube Video-->
+            <h2 id="beauty-of-cinema-heading">The beauty of cinema</h2>
+            <p>
+                To capture the mood of this site, I've included a short video montage that celebrates the visual and emotional power of cinema
+            </p>
+
+        <figure>
+            <!--Using the Iframe below and within copyright laws I embed a Youtube video into the website with credit to the creator in the credits section-->
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/dKWWGdBbGKk"
+                title="The beauty of Cinema"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+        <figcaption>
+            Video credit: <a href="https://www.youtube.com/watch?v=dKWWGdBbGKk">
+                Original creator on Youtube
+            </a>
+        </figcaption>
+        </figure>
+    </section>
+
+
+</main>
+</body>
+</html>
