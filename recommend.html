@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Recommend a film to Jay's Film Shelf">
+    <title>Jay's Film Shelf - Recommend a Film</title>
+
+    <link rel="stylesheet" href="css/pico.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header>
+        <nav>
+            <strong>Jay's Film Shelf</strong>
+            <ul>
+                <li><a href="index.html">Now Showing</a></li>
+                <li><a href="old-classics.html">Old Classics</a></li>
+                <li><a href="modern-gems.html">Modern Gems</a></li>
+                <li><a href="recommend.html" aria-current="page">Recommend a Film</a></li>
+                <li><a href="references.html">Credits</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <h1>Recommend a Film</h1>
+
+        <!-- Intro to the page -->
+        <section aria-labelledby="recommend-intro">
+            <h2 id="recommend-intro">Add to the Shelf</h2>
+            <p>
+                The shelf is far from complete. If there's a film you think deserves a place here –
+                whether it's a hidden gem, an all-time favourite, modern or classic,
+                I would love to hear about it.
+            </p>
+            <p>
+                Use the form below to recommend a film. I'm most interested in why it matters to you.
+                This is all subjective, so tell me about a specific scene, performance, theme or feeling you got from this film.
+            </p>
+        </section>
+
+        <!-- Recommendation form -->
+        <section aria-labelledby="reccomend-form-heading">
+            <h2 id="reccomend-form-heading">Your Recommendation</h2>
+
+            <!--This form will have JavaScript validation added later-->
+            <form id="reccomend-form" action="#" method="post" novalidate>
+                <!--The # was used inside action to stop data being transmitted from this form.
+                The UCL webserver is static so the # will prevent errors after submitting the form.
+                The "post" method is used for longer text, which better suits this text area heavy form.
+                The novalidate attribute prevents the browser's default error alerts,
+                allowing custom JavaScript validation messages instead.
+                -->
+
+                <!-- Your name field -->
+                <div>
+                    <label for="name">Your Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        minlength="2"
+                        required
+                        placeholder="e.g. Jay"
+                        aria-describedby="name-error">
+                    <p class="form-error" id="name-error" role="alert"></p>
+                </div>
+
+                <!-- Email address field -->
+                <div>
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required
+                        placeholder="e.g. you@example.com"
+                        aria-describedby="email-error">
+                    <p class="form-error" id="email-error" role="alert"></p>
+                </div>
+
+                <!-- Film title -->
+                <div>
+                    <label for="film-title">Film Title</label>
+                    <input
+                        type="text"
+                        id="film-title"
+                        name="film-title"
+                        required
+                        placeholder="e.g. Whiplash"
+                        aria-describedby="film-title-error">
+                    <p class="form-error" id="film-title-error" role="alert"></p>
+                </div>
+
+                <!-- Year of the movie (optional) -->
+                <div>
+                    <label for="year">Year (Optional)</label>
+                    <input
+                        type="number"
+                        id="year"
+                        name="year"
+                        min="1900"
+                        max="2026"
+                        placeholder="e.g. 2014"
+                        aria-describedby="year-error">
+                    <p class="form-error" id="year-error" role="alert"></p>
+                </div>
+
+                <!-- Genre select -->
+                <div>
+                    <label for="genre">Genre</label>
+                    <select id="genre" name="genre" required aria-describedby="genre-error">
+                        <option value="">Please choose one</option>
+                        <option value="drama">Drama</option>
+                        <option value="comedy">Comedy</option>
+                        <option value="thriller">Thriller</option>
+                        <option value="sci-fi">Sci-Fi</option>
+                        <option value="action">Action</option>
+                        <option value="horror">Horror</option>
+                        <option value="animation">Animation</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <p class="form-error" id="genre-error" role="alert"></p>
+                </div>
+
+                <!-- Why they recommend - textarea -->
+                <div>
+                    <label for="reason">Why do you recommend this film?</label>
+                    <textarea
+                        id="reason"
+                        name="reason"
+                        rows="5"
+                        required
+                        minlength="20"
+                        placeholder="Tell me what makes this film special..."
+                        aria-describedby="reason-error"></textarea>
+                    <p class="form-error" id="reason-error" role="alert"></p>
+                </div>
+
+                <!-- Consent checkbox -->
+                <div>
+                    <label>
+                        <input type="checkbox" id="follow-up" name="follow-up">
+                        It's okay if you contact me about this recommendation
+                    </label>
+                </div>
+
+                <button type="submit">Send Recommendation</button>
+
+                <p id="form-message" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Jay's Film Shelf | Built for Web Technologies Module</p>
+        <p>
+            <a href="references.html">Image Credits & References</a>
+        </p>
+    </footer>
+
+    <!-- JavaScript for form validation will be added here later -->
+    <!-- <script src="js/form-validation.js"></script> -->
+</body>
+</html>

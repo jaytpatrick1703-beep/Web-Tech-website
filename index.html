@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!--The characterSet "UTF-8" enables English language characters, letters and emojis. It's the most common character set-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--The viewport meta tag supports mobile-first UX design. Device-width for layout matching device width + scale 1 means the website is set at 100% zoom-->
+    <meta name="description" content="Jay's Film Shelf - A personal collection of cinema classics and modern gems worth watching">
+    <title>Jay's Film Shelf - Welcome</title>
+
+    <link rel="stylesheet" href="css/pico.min.css">
+    <!--Pico.css minimal style framework-->
+
+    <link rel="stylesheet" href="css/style.css">
+    <!--Custom cinema theme-->
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!--Skip link for screen readers to jump straight to the main content-->
+
+    <header>
+        <nav>
+            <strong>Jay's Film Shelf</strong>
+            <ul>
+                <li><a href="index.html" aria-current="page">Now Showing</a></li>
+                <!--aria-current="page" helps screen readers announce which page the user is currently on. This assists visually impaired users to navigate the site easier-->
+                <li><a href="old-classics.html">Old Classics</a></li>
+                <li><a href="modern-gems.html">Modern Gems</a></li>
+                <li><a href="recommend.html">Recommend a Film</a></li>
+                <li><a href="references.html">Credits</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero section with cinema curtains background -->
+        <section class="hero hero-home" aria-labelledby="hero-heading">
+            <h1 id="hero-heading">Welcome to Jay's Film Shelf</h1>
+            <p>A personal collection of films that shaped my love for cinema</p>
+        </section>
+
+        <!-- About Jay section -->
+        <section aria-labelledby="about-jay-heading">
+            <h2 id="about-jay-heading">About Me</h2>
+            <div class="prose">
+                <p>
+                    Like many people my age, my love for film started with the MCU.
+                    My childhood self had his idea of cinema shaped by those larger-than-life heroes.
+                    But when the dust settled and the hype started to die down after <em>Endgame</em>,
+                    I still yearned for that cinematic experience I had felt as a kid. I realised I had
+                    barely touched the surface of cinema.
+                </p>
+
+                <p>
+                    That curiosity sent me down a new path.
+                    I reached out to a family friend who works in the film industry
+                    and asked for a starter pack – a gateway into "true cinema" apparently.
+                    From there, everything changed. One recommendation led to another, and soon,
+                    I found myself completely absorbed by stories, styles, and cultures I'd never experienced before.
+                </p>
+
+                <p>
+                    This website is a small reflection of that journey:
+                    a personal shelf of the films that I still think about today.
+                </p>
+            </div>
+        </section>
+
+        <!-- About the site section -->
+        <section aria-labelledby="about-site-heading">
+            <h2 id="about-site-heading">Grab Your Popcorn and Take Your Seats</h2>
+            <p>
+                Welcome to Jay's Film Shelf: the small corner of the internet where the lights darken, the screen widens and stories take centre stage.
+                I've watched many films, definitely too many. These are the films that genuinely stayed with me far after the credits rolled.
+                I'll take you through timeless classics to modern gems – each one has earned its place for a unique reason.
+            </p>
+            <p>
+                I want you to think of this site as a friendly recommendation. I am here to enjoy these films not critique them, and if any catch your eye,
+                I implore you to give it a watch. Strictly no spoiler zone – just highlights and personal favourite moments for films that deserve a watch.
+            </p>
+        </section>
+
+        <!-- The Beauty of Cinema video section -->
+        <section aria-labelledby="beauty-of-cinema-heading">
+            <h2 id="beauty-of-cinema-heading">The Beauty of Cinema</h2>
+            <p>
+                To capture the mood of this site, I've included a short video montage that celebrates the visual and emotional power of cinema.
+            </p>
+
+            <figure>
+                <!--Using the iframe below and within copyright laws I embed a Youtube video into the website with credit to the creator in the credits section-->
+                <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/c9iCUxuWSwQ?si=0xcwacgtrIbHMola&rel=0"
+                    title="The Beauty of Cinema - YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                <figcaption>
+                    Video credit: <a href="https://www.youtube.com/watch?v=c9iCUxuWSwQ" target="_blank" rel="noopener noreferrer">
+                        Original creator on YouTube
+                    </a>
+                </figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Jay's Film Shelf | Built for Web Technologies Module</p>
+        <p>
+            <a href="references.html">Image Credits & References</a>
+        </p>
+    </footer>
+</body>
+</html>
